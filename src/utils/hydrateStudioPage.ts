@@ -428,14 +428,8 @@ export function hydrateStudioPage(
       cleanups.push(() => window.removeEventListener('resize', drawPortrait));
 
       const hero = rootEl.querySelector<HTMLElement>('#section-intro');
-      if (hero && window.innerWidth >= 1200 && !window.scrollY && !location.hash) {
+      if (hero && !window.scrollY && !location.hash) {
         cleanups.push(playHeroIntro(hero, portrait, [header, wonLogo]));
-      } else if (hero && window.innerWidth < 1200 && !window.scrollY && !location.hash &&
-        !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        const entrance = gsap.timeline().from(hero.querySelectorAll('.js-mask'), {
-          yPercent: 25, opacity: 0, stagger: 0.09, duration: 0.85, ease: 'power3.out',
-        }).from(introCanvas, { opacity: 0, duration: 0.8 }, 0.35);
-        cleanups.push(() => entrance.revert());
       }
     }
 
@@ -1099,16 +1093,38 @@ export function hydrateStudioPage(
         -1
       );
 
-      gsap.timeline({
-        scrollTrigger: {
-          trigger: callMeSec,
-          start: 'top top',
-          end: 'bottom bottom',
-          scrub: true,
-        },
-      }).to(spans, {
-        yPercent: (_i, el: HTMLElement) => parseFloat(el.dataset.ty || '0'),
-        ease: 'none',
+      mm.add('(min-width: 1200px)', () => {
+        gsap.timeline({
+          scrollTrigger: {
+            trigger: callMeSec,
+            start: 'top top',
+            end: 'bottom bottom',
+            scrub: true,
+          },
+        }).to(spans, {
+          yPercent: (_i, el: HTMLElement) => parseFloat(el.dataset.ty || '0'),
+          ease: 'none',
+        });
+      });
+      mm.add('(max-width: 1199px) and (prefers-reduced-motion: no-preference)', () => {
+        const subtitle = callMeSec.querySelector('.styles_callMeSec_centerSub__S_aEv');
+        const fan = gsap.timeline({
+          scrollTrigger: {
+            trigger: callMeSec,
+            start: 'top 12%',
+            end: 'bottom 92%',
+            scrub: 0.85,
+          },
+        }).fromTo(spans, { yPercent: 0 }, {
+          yPercent: (_i, el: HTMLElement) => Number(el.dataset.ty),
+          duration: 1,
+          ease: 'sine.inOut',
+        });
+        if (subtitle) {
+          fan.fromTo(subtitle, { opacity: 0, y: 12 }, {
+            opacity: 1, y: 0, duration: 0.42, ease: 'sine.out',
+          }, 0.55);
+        }
       });
     }
   }

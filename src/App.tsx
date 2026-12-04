@@ -4,7 +4,7 @@ import { hydrateStudioPage } from './utils/hydrateStudioPage';
 import { resolveRouteKey, type RouteKey } from './utils/studioLogic';
 
 const titles: Record<RouteKey, string> = {
-  home: 'Shihan M. Pradeep Babu | Zen Isshinryu Karate',
+  home: 'Shihan M. Pradeep Babu | Karate & PRAJAYA Foundation',
   about: 'Life & Achievements | Shihan M. Pradeep Babu',
   services: 'Karate Training | Shihan M. Pradeep Babu',
   mentorship: 'Karate Programs | Shihan M. Pradeep Babu',

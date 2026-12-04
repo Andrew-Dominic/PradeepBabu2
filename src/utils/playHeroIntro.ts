@@ -25,6 +25,11 @@ export function playHeroIntro(
     gsap.set(name, { yPercent: 110 });
   }, hero);
 
+  const initialWidth = window.innerWidth;
+  const mobile = initialWidth < 1200;
+  const onResize = () => {
+    if (!mobile || window.innerWidth !== initialWidth) finish();
+  };
   let finished = false;
   let started = false;
   const finish = () => {
@@ -32,7 +37,7 @@ export function playHeroIntro(
     finished = true;
     window.clearTimeout(fallback);
     window.removeEventListener('scroll', skipOnScroll);
-    window.removeEventListener('resize', finish);
+    window.removeEventListener('resize', onResize);
     motion.removeEventListener('change', finish);
     context.revert();
   };
@@ -51,7 +56,7 @@ export function playHeroIntro(
       const captionBox = caption.getBoundingClientRect();
       const captionCentre = captionBox.top + captionBox.height / 2;
       const captionOrigin = Number(gsap.getProperty(caption, 'y')) - captionCentre;
-      const beat = 0.88;
+      const beat = mobile ? 0.62 : 0.88;
       gsap.set(overlay, { opacity: 1 });
       gsap.set(caption, {
         x: `+=${centre - captionBox.left - captionBox.width / 2}`,
@@ -93,7 +98,7 @@ export function playHeroIntro(
       const settle = 0.72 + words.length * beat + 0.24;
       timeline.to(name, { yPercent: -110, duration: 0.55 }, settle);
       const indent = rows[1].left - rows[0].left;
-      timeline.to(words, { x: (i: number) => i === 1 ? -indent : 0, duration: 1.15 }, settle);
+      timeline.to(words, { x: (i: number) => i === 1 && !mobile ? -indent : 0, duration: 1.15 }, settle);
       timeline.to(words[1], { x: 0, duration: 0.85 }, settle + 1.15);
       timeline.to(nav, { opacity: 1, duration: 0.8 }, settle + 0.5);
       timeline.to(details, { opacity: 1, duration: 0.8 }, settle + 1.4);
@@ -105,7 +110,7 @@ export function playHeroIntro(
 
   const fallback = window.setTimeout(start, 1200);
   window.addEventListener('scroll', skipOnScroll, { passive: true });
-  window.addEventListener('resize', finish);
+  window.addEventListener('resize', onResize);
   motion.addEventListener('change', finish);
   Promise.allSettled([document.fonts.ready, portrait.decode()]).then(start);
   return finish;
