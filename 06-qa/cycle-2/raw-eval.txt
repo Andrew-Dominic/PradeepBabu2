@@ -1,0 +1,39 @@
+### Result
+{
+  "root_bg": "rgb(10, 10, 10)",
+  "root_color": "rgb(239, 81, 67)",
+  "root_font": "avantt, \"avantt Fallback\", sans-serif",
+  "header_position": "fixed",
+  "header_width": "54px",
+  "header_z": "401",
+  "burger_width": "24px",
+  "burger_height": "52.5px",
+  "burger_bg": "rgba(0, 0, 0, 0)",
+  "burger_radius": "0px",
+  "connect_bg": "rgb(255, 178, 97)",
+  "connect_color": "rgb(239, 81, 67)",
+  "connect_radius": "0px",
+  "connect_height": "57.75px",
+  "hero_h2_size": "189.75px",
+  "hero_h2_weight": "800",
+  "hero_h2_color": "rgb(239, 81, 67)",
+  "hero_h2_transform": "uppercase",
+  "nav_item_size": null,
+  "nav_item_weight": null,
+  "nav_item_spacing": null,
+  "h108_size": "81px",
+  "h108_weight": "700",
+  "h108_lh": "76.95px",
+  "exp_bg": "rgba(0, 0, 0, 0)",
+  "exp_title_size": null,
+  "exp_title_weight": null,
+  "brand_title_size": null,
+  "brand_title_weight": null,
+  "footer_bg": null,
+  "cookie_bg": null,
+  "cookie_radius": null
+}
+### Ran Playwright code
+```js
+await page.evaluate('() => {\n  const get = (sel, prop) => {\n    const el = document.querySelector(sel);\n    return el ? getComputedStyle(el)[prop] : null;\n  };\n  return {\n    root_bg: get("body", "backgroundColor"),\n    root_color: get("body", "color"),\n    root_font: get("body", "fontFamily"),\n    header_position: get(".styles_header__I7JDT", "position"),\n    header_width: get(".styles_header__I7JDT", "width"),\n    header_z: get(".styles_header__I7JDT", "zIndex"),\n    burger_width: get(".styles_burger__5IS8Z", "width"),\n    burger_height: get(".styles_burger__5IS8Z", "height"),\n    burger_bg: get(".styles_burger__5IS8Z", "backgroundColor"),\n    burger_radius: get(".styles_burger__5IS8Z", "borderRadius"),\n    connect_bg: get(".styles_header_btn___W5Kh", "backgroundColor"),\n    connect_color: get(".styles_header_btn___W5Kh", "color"),\n    connect_radius: get(".styles_header_btn___W5Kh", "borderRadius"),\n    connect_height: get(".styles_header_btn___W5Kh", "height"),\n    hero_h2_size: get(".styles_heading_260__FoBWx", "fontSize"),\n    hero_h2_weight: get(".styles_heading_260__FoBWx", "fontWeight"),\n    hero_h2_color: get(".styles_heading_260__FoBWx", "color"),\n    hero_h2_transform: get(".styles_heading_260__FoBWx", "textTransform"),\n    nav_item_size: get(".styles_caption_12__x921f", "fontSize"),\n    nav_item_weight: get(".styles_caption_12__x921f", "fontWeight"),\n    nav_item_spacing: get(".styles_caption_12__x921f", "letterSpacing"),\n    h108_size: get(".styles_heading_108__nfWJE", "fontSize"),\n    h108_weight: get(".styles_heading_108__nfWJE", "fontWeight"),\n    h108_lh: get(".styles_heading_108__nfWJE", "lineHeight"),\n    exp_bg: get(".style_experienceSection__VptL4", "backgroundColor"),\n    exp_title_size: get(".styles_display_240__d13L7", "fontSize"),\n    exp_title_weight: get(".styles_display_240__d13L7", "fontWeight"),\n    brand_title_size: get(".styles_heading_80__s237B", "fontSize"),\n    brand_title_weight: get(".styles_heading_80__s237B", "fontWeight"),\n    footer_bg: get(".style_footer__352_7", "backgroundColor"),\n    cookie_bg: get(".style_cookie_notice__a9jG_", "backgroundColor"),\n    cookie_radius: get(".style_cookie_notice__a9jG_", "borderRadius")\n  };\n}');
+```

@@ -1,0 +1,67 @@
+0: 0001 (1).jpeg
+1: 0001.jpeg
+2: 0003.jpeg
+3: 0010.jpeg
+4: 0011.jpeg
+5: 0013.jpeg
+6: 0016.jpeg
+7: 0017 (1).jpeg
+8: 0017.jpeg
+9: 0020.jpeg
+10: 0022.jpeg
+11: 0023.jpeg
+12: 0024.jpeg
+13: 0034.jpeg
+14: IMG-20210223-WA0009.jpg.jpeg
+15: IMG-20210223-WA0010.jpg.jpeg
+16: IMG-20240209-WA0003.jpg.jpeg
+17: IMG-20240209-WA0005.jpg.jpeg
+18: IMG-20240209-WA0027.jpg.jpeg
+19: IMG-20240210-WA0080.jpg.jpeg
+20: IMG_0482.JPG.jpeg
+21: K.jpeg
+22: Professional Smiling Headshot on Transparency.png
+23: Screenshot_2021-05-09-09-50-03-874_com.miui.gallery~2.jpg.jpeg
+24: WhatsApp Image 2026-11-24 at 10.06.32.jpeg
+25: WhatsApp Image 2026-11-24 at 10.06.33 (1).jpeg
+26: WhatsApp Image 2026-11-24 at 10.06.33 (2).jpeg
+27: WhatsApp Image 2026-11-24 at 10.06.33 (3).jpeg
+28: WhatsApp Image 2026-11-24 at 10.06.33 (4).jpeg
+29: WhatsApp Image 2026-11-24 at 10.06.33 (5).jpeg
+30: WhatsApp Image 2026-11-24 at 10.06.33 (6).jpeg
+31: WhatsApp Image 2026-11-24 at 10.06.33 (7).jpeg
+32: WhatsApp Image 2026-11-24 at 10.06.33.jpeg
+33: WhatsApp Image 2026-11-24 at 10.06.34 (1).jpeg
+34: WhatsApp Image 2026-11-24 at 10.06.34 (10).jpeg
+35: WhatsApp Image 2026-11-24 at 10.06.34 (11).jpeg
+36: WhatsApp Image 2026-11-24 at 10.06.34 (12).jpeg
+37: WhatsApp Image 2026-11-24 at 10.06.34 (13).jpeg
+38: WhatsApp Image 2026-11-24 at 10.06.34 (14).jpeg
+39: WhatsApp Image 2026-11-24 at 10.06.34 (15).jpeg
+40: WhatsApp Image 2026-11-24 at 10.06.34 (16).jpeg
+41: WhatsApp Image 2026-11-24 at 10.06.34 (17).jpeg
+42: WhatsApp Image 2026-11-24 at 10.06.34 (18).jpeg
+43: WhatsApp Image 2026-11-24 at 10.06.34 (19).jpeg
+44: WhatsApp Image 2026-11-24 at 10.06.34 (2).jpeg
+45: WhatsApp Image 2026-11-24 at 10.06.34 (20).jpeg
+46: WhatsApp Image 2026-11-24 at 10.06.34 (21).jpeg
+47: WhatsApp Image 2026-11-24 at 10.06.34 (22).jpeg
+48: WhatsApp Image 2026-11-24 at 10.06.34 (23).jpeg
+49: WhatsApp Image 2026-11-24 at 10.06.34 (24).jpeg
+50: WhatsApp Image 2026-11-24 at 10.06.34 (25).jpeg
+51: WhatsApp Image 2026-11-24 at 10.06.34 (26).jpeg
+52: WhatsApp Image 2026-11-24 at 10.06.34 (27).jpeg
+53: WhatsApp Image 2026-11-24 at 10.06.34 (28).jpeg
+54: WhatsApp Image 2026-11-24 at 10.06.34 (29).jpeg
+55: WhatsApp Image 2026-11-24 at 10.06.34 (3).jpeg
+56: WhatsApp Image 2026-11-24 at 10.06.34 (30).jpeg
+57: WhatsApp Image 2026-11-24 at 10.06.34 (31).jpeg
+58: WhatsApp Image 2026-11-24 at 10.06.34 (32).jpeg
+59: WhatsApp Image 2026-11-24 at 10.06.34 (33).jpeg
+60: WhatsApp Image 2026-11-24 at 10.06.34 (4).jpeg
+61: WhatsApp Image 2026-11-24 at 10.06.34 (5).jpeg
+62: WhatsApp Image 2026-11-24 at 10.06.34 (6).jpeg
+63: WhatsApp Image 2026-11-24 at 10.06.34 (7).jpeg
+64: WhatsApp Image 2026-11-24 at 10.06.34 (8).jpeg
+65: WhatsApp Image 2026-11-24 at 10.06.34 (9).jpeg
+66: WhatsApp Image 2026-11-24 at 10.06.34.jpeg
